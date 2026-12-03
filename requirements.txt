@@ -583,8 +583,8 @@ lightning-utilities==0.15.3 ; sys_platform == 'darwin' or sys_platform == 'linux
 loguru==0.7.3 ; sys_platform == 'darwin' or sys_platform == 'linux' \
     --hash=sha256:19480589e77d47b8d85b2c827ad95d49bf31b0dcde16593892eb51dd18706eb6 \
     --hash=sha256:31a33c10c8e1e10422bfd431aeb5d351c7cf7fa671e3c4df004162264b28220c
-mamba-ssm==2.3.0 ; sys_platform == 'linux' \
-    --hash=sha256:8294e12125f76021e4e190f4137e84a84935920eeda5d0037a6917524456b303
+mamba-ssm==2.3.2.post1 ; sys_platform == 'linux' \
+    --hash=sha256:104cc47e9101e5401a675fa2b784f2952b9b037f3b1dd83b5ac544394e95d028
 markdown-it-py==4.0.0 ; sys_platform == 'darwin' or sys_platform == 'linux' \
     --hash=sha256:87327c59b172c5011896038353a81343b6754500a08cd7a4973bb48c6d578147 \
     --hash=sha256:cb0a2b4aa34f932c007117b194e945bd74e0ec24133ceb5bac59009cda1cb9f3
